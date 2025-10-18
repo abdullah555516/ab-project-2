@@ -1,0 +1,70 @@
+.btn-y{
+  background-color: var(--yellow-secondary);
+  border: none;
+  color:var(--hover-mulberry);
+  padding: 15px 32px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .6s;
+  &:hover {
+    background-color: var(--hover-mulberry);
+    color: var(--normal-white);
+    
+  }
+  i{
+    padding: 5px;
+    font-size: 16px;
+    margin-left: 5px;
+  }
+}
+.btn-r{
+  background-color: var(--red-primary);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .6s;
+  &:hover {
+    background-color: var(--hover-mulberry);
+    
+  }
+  i{
+    padding: 5px;
+    font-size: 16px;
+    margin-left: 5px;
+  }
+}
+.btn-a{
+  background-color: var(--hover-mulberry);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .6s;
+  &:hover {
+    background-color: var(--red-primary);
+    
+  }
+  i{
+    padding: 5px;
+    font-size: 16px;
+    margin-left: 5px;
+  }
+}
